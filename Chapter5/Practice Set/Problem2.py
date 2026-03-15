@@ -1,0 +1,23 @@
+'''Write a program to input eight numbers from the user and display all the unique 
+numbers (once). '''
+
+numbers = set()
+
+num1 = int(input("Enter the number :- "))
+numbers.add(num1)
+num2 = int(input("Enter the number :- "))
+numbers.add(num2)
+num3 = int(input("Enter the number :- "))
+numbers.add(num3)
+num4 = int(input("Enter the number :- "))
+numbers.add(num4)
+num5 = int(input("Enter the number :- "))
+numbers.add(num5)
+num6 = int(input("Enter the number :- "))
+numbers.add(num6)
+num7 = int(input("Enter the number :- "))
+numbers.add(num7)
+num8 = int(input("Enter the number :- "))
+numbers.add(num8)
+
+print(numbers)
